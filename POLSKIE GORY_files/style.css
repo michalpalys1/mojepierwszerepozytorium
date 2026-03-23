@@ -1,0 +1,35 @@
+body{
+background-color:#ffeba6;
+background-image:url('POLSKIE_GORY_dane/tlo.jpg');
+background-repeat:no-repeat;
+background-position:bottom;
+background-size: 100%;
+font-family: Verdana, Geneva, Arial, Helvetica, sans-serif;
+padding-bottom:100px;
+}
+
+h1{
+background-image: url('POLSKIE_GORY_dane/ikona.png');
+padding-left: 100px;
+background-repeat: no-repeat;
+}
+
+.left{
+float: left;
+margin-right: 20px;
+}
+.right{
+float: right;
+margin-left: 20px;
+}
+
+ul{
+list-style-image: url('POLSKIE_GORY_dane/strzalka.png');
+}
+
+div {
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-bottom: 200px;
+    margin-top: 20px;
+}
